@@ -1,16 +1,16 @@
 :root {
-    --text-color: #cdd6f4;
+    --text-color: #f5f5f5;
     --text-color-alternative: rgb(118, 118, 118);
-    --background-color: #181825;
-    --icon-color: #bac2de;
-    --subheading-color: #bac2de;
-    --pill-text-color: #bac2de;
-    --pill-background-color: #1e1e2e;
+    --background-color: #171717;
+    --icon-color: #f5f5f5;
+    --subheading-color: #f5f5f5;
+    --pill-text-color: #f5f5f5;
+    --pill-background-color: #1f1f1f;
     --discord-status-online: #a6e3a1;
     --discord-status-idle: #f9e2af;
     --discord-status-dnd: #f38ba8;
     --discord-status-offline: #cdd6f4;
-    --card-background-color: #1e1e2e;
+    --card-background-color: #1f1f1f;
     --radius: 999px;
 }
 body {
