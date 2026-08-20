@@ -8,8 +8,12 @@
 		try {
 			const res = await fetch('https://lastfm.suhayb10910.workers.dev');
 			if (!res.ok) throw new Error(`HTTP ${res.status}`);
+
 			const data = await res.json();
-			lastTrack = data.track || 'No recent track';
+
+			lastTrack = data.artist
+				? `${data.track} by ${data.artist}`
+				: data.track || 'No recent track';
 		} catch (e) {
 			error = `Failed to fetch: ${e instanceof Error ? e.message : String(e)}`;
 		}
