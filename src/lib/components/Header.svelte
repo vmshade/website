@@ -1,4 +1,4 @@
-<img src="/jirachi_gen9.png" alt="vmshade logo" width="145" height="114" class="logo" />
+<img src="/lilith.png" alt="vmshade logo" width="150" height="150" class="logo" />
 
 <h3>Hey, I'm vmshade</h3>
 

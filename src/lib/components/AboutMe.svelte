@@ -21,7 +21,8 @@
 	A <span bind:this={ageElement}></span> year old Developer and Hardware Engineer
 </p>
 
-<p>I use <a id="fedora">Fedora</a> with <a id="niri">Niri</a> and the <a id="umbra">Umbra</a> theme</p>
+<p>I use <a id="fedora">Fedora</a> with <a id="niri">Niri</a></p>
+<p>I enjoy gaming, reading, programming, hardware design, and listening to music.</p>
 
 <style>
 	p {
@@ -41,12 +42,5 @@
 		background-clip: text;
 		color: transparent;
 		-webkit-text-fill-color: transparent;
-	}
-	
-	#umbra {
-		background: linear-gradient(to right, #f5f5f5, #8a8a8a);
-		-webkit-background-clip: text;
-		background-clip: text;
-		color: transparent;
 	}
 </style>
