@@ -8,14 +8,14 @@
 </svelte:head>
 
 <div class="error">
-    <img src="/lilith-error.gif" alt="vmshade" class="logo" />
+    <img src="/404.png" alt="vmshade" class="logo" />
     <h2>404 - This page could not be found.</h2>
 </div>
 
 <style>
     .logo {
-    width: 498px;
-    height: 380px;
+    width: 150px;
+    height: 150px;
     object-fit: contain;
     margin-bottom: 1rem;
     border-radius: 15px;
