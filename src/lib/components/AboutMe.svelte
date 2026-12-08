@@ -18,7 +18,7 @@
 </script>
 
 <p>
-	A <span bind:this={ageElement}></span> year old Developer and Hardware Engineer
+	A <span bind:this={ageElement}></span> year old self-taught developer and hardware engineer
 </p>
 
 <p>I use <a id="fedora">Fedora</a> with <a id="niri">Niri</a></p>

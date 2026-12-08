@@ -1,10 +1,11 @@
 <script lang="ts">
 	import Header from '$lib/components/Header.svelte';
 	import AboutMe from '$lib/components/AboutMe.svelte';
-	import LastFMStatus from '$lib/components/LastFMStatus.svelte';
+	import NowPlaying from '$lib/components/NowPlaying.svelte';
 	import DiscordStatus from '$lib/components/DiscordStatus.svelte';
 	import Pill from '$lib/components/PillComponent.svelte';
 	import Socials from '$lib/components/Socials.svelte';
+	import Buttons from '$lib/components/Buttons.svelte';
 </script>
 
 <Header />
@@ -13,7 +14,7 @@
 <div style="display: flex; flex-direction: column; align-items: flex-start;">
 	<p class="Subheading">Status</p>
 	<DiscordStatus />
-	<LastFMStatus />
+	<NowPlaying />
 </div>
 
 <p class="Subheading">Languages</p>
