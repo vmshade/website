@@ -3,10 +3,10 @@
 
     const buttons: Button[] = [
         { src: '/buttons/miku.gif', alt: 'Miku' },
-        { src: '/buttons/inari.gif', alt: 'Inari' },
         { src: '/buttons/konata.gif', alt: 'Luckystar' },
         { src: '/buttons/neocities_button.gif', alt: 'Neocities' },
-        { src: '/buttons/pokemon.gif', alt: 'Pokemon' }
+        { src: '/buttons/pokemon.gif', alt: 'Pokemon' },
+        { src: '/buttons/vmshade.gif', alt: 'vmshade' }
     ];
 </script>
 

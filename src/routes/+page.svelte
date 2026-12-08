@@ -10,6 +10,7 @@
 
 <Header />
 <AboutMe />
+<Buttons />
 
 <div style="display: flex; flex-direction: column; align-items: flex-start;">
 	<p class="Subheading">Status</p>
